@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Sleepy Mona 🌻</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#fff9ed; --yellow:#f7c948; --gold:#e9a91a; --brown:#4b3828;
+      --pink:#ef9cae; --white:#fff; --shadow:0 18px 50px rgba(75,56,40,.14);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--brown);font-family:Poppins,sans-serif;overflow-x:hidden}
+    .petals{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+    .petal{position:absolute;top:-30px;font-size:22px;animation:fall linear infinite;opacity:.75}
+    @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+    nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);width:min(92%,900px);z-index:10;background:rgba(255,255,255,.75);backdrop-filter:blur(14px);border:1px solid rgba(75,56,40,.08);border-radius:999px;padding:10px 18px;display:flex;justify-content:center;gap:22px;box-shadow:0 8px 30px rgba(75,56,40,.08)}
+    nav a{color:var(--brown);text-decoration:none;font-size:13px;font-weight:600}
+    section{position:relative;z-index:1;min-height:100vh;padding:100px 22px 70px;display:flex;align-items:center;justify-content:center}
+    .hero{text-align:center;background:radial-gradient(circle at 50% 30%,#fffef9 0,#fff9ed 48%,#fff0c9 100%)}
+    .sunflower{font-size:70px;animation:sway 3s ease-in-out infinite;display:inline-block}
+    @keyframes sway{50%{transform:rotate(7deg) scale(1.05)}}
+    h1,h2{font-family:"DM Serif Display",serif;font-weight:400;margin:10px 0}
+    h1{font-size:clamp(54px,11vw,110px);line-height:.95}
+    h2{font-size:clamp(40px,7vw,72px)}
+    .sub{font-size:clamp(15px,2vw,20px);max-width:650px;margin:18px auto;color:#725d49;line-height:1.8}
+    .date{display:inline-block;background:#fff;border-radius:999px;padding:9px 18px;margin-top:12px;font-weight:600;box-shadow:var(--shadow)}
+    .btn{border:0;background:var(--brown);color:#fff;padding:14px 22px;border-radius:999px;font-family:inherit;font-weight:600;cursor:pointer;margin:10px 5px;transition:.2s}
+    .btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(75,56,40,.2)}
+    .btn.alt{background:var(--yellow);color:var(--brown)}
+    .wrap{width:min(1000px,100%)}
+    .center{text-align:center}
+    .card{background:rgba(255,255,255,.78);border:1px solid rgba(75,56,40,.08);border-radius:30px;padding:28px;box-shadow:var(--shadow)}
+    .memory{display:grid;grid-template-columns:minmax(250px,420px) 1fr;gap:40px;align-items:center}
+    .memory img{width:100%;border-radius:24px;display:block;box-shadow:0 15px 40px rgba(75,56,40,.18)}
+    .caption{font-size:14px;line-height:1.9;color:#735f4d}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+    .love-card{padding:26px;border-radius:25px;background:#fff;box-shadow:var(--shadow);text-align:center}
+    .love-card .emoji{font-size:38px}
+    .love-card h3{margin:10px 0 8px}
+    .love-card p{font-size:14px;line-height:1.7;color:#735f4d}
+    .letter{max-width:760px;margin:auto;font-size:16px;line-height:2;color:#675342}
+    .hidden-message{display:none;margin:25px auto 0;max-width:650px;background:#fff;border-radius:24px;padding:24px;box-shadow:var(--shadow);font-size:17px;line-height:1.8}
+    .food{font-size:55px}
+    footer{position:relative;z-index:1;text-align:center;padding:40px 20px 70px;background:#fff3d3}
+    .small{font-size:12px;color:#8b7661}
+    @media(max-width:720px){
+      nav{gap:12px;padding:9px 12px} nav a{font-size:11px}
+      .memory{grid-template-columns:1fr;gap:24px}
+      .grid{grid-template-columns:1fr}
+      section{padding-top:90px}
+    }
+  </style>
+</head>
+<body>
+  <!-- EDITABLE DETAILS: change the text below and the image filename whenever you want. -->
+  <div class="petals" aria-hidden="true">
+    <span class="petal" style="left:8%;animation-duration:9s">🌻</span>
+    <span class="petal" style="left:28%;animation-duration:12s;animation-delay:2s">✨</span>
+    <span class="petal" style="left:52%;animation-duration:10s;animation-delay:1s">🌻</span>
+    <span class="petal" style="left:75%;animation-duration:13s;animation-delay:4s">✨</span>
+    <span class="petal" style="left:91%;animation-duration:11s;animation-delay:3s">🌻</span>
+  </div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#memory">Memory</a>
+    <a href="#letter">Letter</a>
+    <a href="#surprise">Surprise 🎁</a>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="wrap">
+      <div class="sunflower">🌻</div>
+      <p class="sub">A tiny little corner of the internet, made especially for</p>
+      <h1>Monali</h1>
+      <div class="date">01 September 2026 🎂</div>
+      <p class="sub">Happy Birthday to my favourite <b>Sleepy Mona</b> 💛</p>
+      <a href="#memory"><button class="btn alt">Open your birthday story ↓</button></a>
+    </div>
+  </section>
+
+  <section id="memory">
+    <div class="wrap">
+      <div class="memory card">
+        <img src="monali-childhood.jpg" alt="Monali as a child">
+        <div>
+          <div class="food">🌻🍕🍝</div>
+          <h2>Look at you...</h2>
+          <p class="caption">
+            Before the sleepy eyes, the pasta cravings, the pizza missions and all the memories still waiting to happen...
+            there was this little Monali. 🥹
+          </p>
+          <p class="caption">
+            Some things change with time. But that adorable little person in this photo grew into someone
+            who deserves a birthday as warm and bright as a sunflower, Aur ha ye mat puchna 
+            ki ye photo kaha se mili.😂😂😂
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="letter">
+    <div class="wrap center">
+      <h2>A little letter for you 💌</h2>
+      <div class="card letter">
+        <p>Dear Monali,</p>
+        <p>
+          Happy Birthday, Sleepy Mona! 🌻
+        </p>
+        <p>I know tumhe website ya ye sab kuch accha nahi laga hoga 
+          but mene ye bohot phele se socha tha ki ye banau 
+        </p>
+        <p>So mene ye decent sa site banaya hai ye I hope tumhe pasand aye</p> 
+
+          I hope this year gives you countless reasons to smile, peaceful mornings,
+          beautiful sunsets, unlimited pasta and pizza, and moments that feel like your favourite song.
+        </p>
+        <p>
+          You have this special way of making ordinary moments feel a little more memorable.
+          So today, I just wanted to remind you that you are genuinely special to me.
+        </p>
+        <p>
+          Keep being your weird, sleepy, sunflower-loving, Italian-food-loving self.
+          And Igoring me 🙄, I hope you remember that someone is always
+          cheering for you. ❤️
+        </p><P>Aur tum best tho hoo hi..🗿</P>
+        <p>
+          Here's to another beautiful chapter of your life.
+          May it be full of happiness, good music, great food, good health.
+        </p>
+        <P><b>"Because if i make new friends,
+                how can they ever be you?" </b></P>
+        <p><b>Happy Birthday, Monali. 🌻❤️</b></p>
+        <p>— Karan</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap center">
+      <h2>Things that feel very <i>you</i> ✨</h2>
+      <div class="grid">
+        <div class="love-card"><div class="emoji">🍝</div><h3>Pasta</h3><p>Because apparently pasta can solve approximately 97% of life's problems.</p></div>
+        <div class="love-card"><div class="emoji">🍕</div><h3>Pizza</h3><p>A birthday without pizza would simply be unacceptable. We both know that.</p></div>
+        <div class="love-card"><div class="emoji">🎶</div><h3>MJ</h3><p>A little Michael Jackson, a little dancing, and suddenly the day is better.</p></div>
+      </div>
+      <div class="card" style="margin-top:25px">
+        <div class="food">🌻</div>
+        <h3>And your sunflower thing...</h3>
+        <p class="caption">If happiness had a colour, I think yours would be sunflower yellow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="surprise">
+    <div class="wrap center">
+      <h2>One last thing... 🎁</h2>
+      <p class="sub">Don't press this unless you're ready for an unnecessarily cheesy message.</p>
+      <button class="btn" onclick="reveal()">🎁 Open your surprise</button>
+      <div id="secret" class="hidden-message">
+        THE MONALI... tum end tak aa hi gayi 🥹🌻<br><br>
+
+Sach bolu toh mujhe nahi pata ye sab dekh ke tumhe kaisa lagega,
+but maine ye banate time bas ek hi cheez sochi thi
+ki tumhare face pe ek genuine si smile aa jaye. ❤️<br><br>
+
+Tum hamesha khush raho,aur life mein bohot saari achhi memories banao.
+Bas Aur kya chaiye. 🫶🏻<br><br>
+
+Aur agar tum abhi smile kar rahi ho... ya gussa bhi hoo.. 😂
+toh haan, mission successful. 😂😌🌻
+        <b>Now go get yourself some pasta and pizza. It's your birthday. 🍝🍕</b>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div></div>
+    <div class="small">01 • 09 • 2026 &nbsp; | &nbsp; 🌻</div>
+  </footer>
+
+  <script>
+    function reveal(){
+      const box = document.getElementById("secret");
+      box.style.display = box.style.display === "block" ? "none" : "block";
+      if(box.style.display === "block") {
+        document.querySelectorAll(".petal").forEach((p,i)=>p.style.animationDuration=(7+i)+"s");
+      }
+    }
+  </script>
+</body>
+</html>
